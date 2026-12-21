@@ -1,16 +1,18 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Prince Enterprises Lucknow | Real Estate & Construction</title>
+<title>Prince Enterprises Lucknow | Construction & Real Estate</title>
+<meta name="description" content="Prince Enterprises Lucknow offers plot buying, selling and building construction services on Sultanpur Road, Ayodhya Road, Sitapur Road and Gomti Nagar.">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Arial,sans-serif;color:#222;background:#f7f8fa;line-height:1.6}
 header{background:#102b46;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
 .logo{font-size:21px;font-weight:bold;color:#f4b942}
 nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
-.hero{background:linear-gradient(90deg,#102b46dd,#102b4670),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1400') center/cover;color:white;text-align:center;padding:100px 15px}
+.hero{background:linear-gradient(90deg,#102b46dd,#102b4670),url('construction_photo_1_hd.jpg') center/cover;color:white;text-align:center;padding:100px 15px}
 .hero h1{font-size:38px;margin-bottom:15px}
 .hero p{font-size:18px;margin-bottom:25px}
 .btn{display:inline-block;background:#e6a832;color:#14283c;padding:12px 23px;border-radius:5px;text-decoration:none;font-weight:bold;margin:5px}
@@ -21,8 +23,15 @@ section{padding:55px 7%}
 .card img{width:100%;height:180px;object-fit:cover}
 .card div{padding:18px}
 .card h3{color:#102b46;margin-bottom:8px}
+.card p{margin:5px 0}
+.price{color:#087443;font-weight:bold;font-size:18px}
 .about{text-align:center;max-width:850px;margin:auto}
 .about p{color:#555}
+.construction-rate{background:#eef3f8}
+.rate-box{background:white;padding:24px;border-radius:10px;text-align:center;box-shadow:0 3px 15px #0001}
+.rate-box h3{color:#102b46;margin-bottom:12px}
+.rate{font-size:25px;font-weight:bold;color:#087443}
+.note{font-size:13px;color:#666;margin-top:15px}
 .contact{background:#102b46;color:white;text-align:center}
 .contact h2{color:#f4b942}
 .contact a{color:white}
@@ -30,6 +39,11 @@ input,textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border
 form{max-width:500px;margin:20px auto}
 button{background:#e6a832;border:0;padding:13px 25px;border-radius:5px;font-weight:bold;cursor:pointer}
 footer{background:#091b2c;color:white;text-align:center;padding:20px}
+@media(max-width:600px){
+.hero h1{font-size:29px}
+.heading{font-size:25px}
+nav{margin-top:10px}
+}
 </style>
 </head>
 <body>
@@ -47,7 +61,7 @@ footer{background:#091b2c;color:white;text-align:center;padding:20px}
 
 <div class="hero" id="home">
 <h1>Build Your Dream With Us</h1>
-<p>Construction | Plot Buying | Plot Selling | Real Estate</p>
+<p>Building Construction | Plot Buying | Plot Selling | Real Estate</p>
 <a class="btn" href="#plots">Explore Plots</a>
 <a class="btn" href="#contact">Contact Us</a>
 </div>
@@ -56,7 +70,7 @@ footer{background:#091b2c;color:white;text-align:center;padding:20px}
 <h2 class="heading">About Our Company</h2>
 <div class="about">
 <h3>Welcome to Prince Enterprises Lucknow</h3>
-<p>We provide construction and real estate services. Our aim is to help customers find suitable plots and plan their dream homes. Contact us for property enquiries, plot buying and selling, and construction services.</p>
+<p>We provide professional construction and real estate services in Lucknow. We help customers find suitable residential and commercial plots and build their dream homes. Contact us for plot buying, selling and construction enquiries.</p>
 </div>
 </section>
 
@@ -64,36 +78,87 @@ footer{background:#091b2c;color:white;text-align:center;padding:20px}
 <h2 class="heading">Our Construction Services</h2>
 <div class="grid">
 <div class="card">
-<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700" alt="House construction">
+<img src="construction_photo_2_hd.jpg" alt="House construction">
 <div><h3>House Construction</h3><p>Residential house construction services.</p></div>
 </div>
 <div class="card">
-<img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=700" alt="Commercial building">
+<img src="construction_photo_3_hd.jpg" alt="Commercial building">
 <div><h3>Commercial Construction</h3><p>Commercial building construction services.</p></div>
 </div>
 <div class="card">
-<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=700" alt="Interior design">
+<img src="construction_photo_4_hd.jpg" alt="Home projects">
 <div><h3>Home Projects</h3><p>Planning and construction consultation.</p></div>
 </div>
 </div>
 </section>
 
-<section id="plots">
-<h2 class="heading">Plots For Sale</h2>
+<section class="construction-rate">
+<h2 class="heading">Building Construction Rates</h2>
 <div class="grid">
+<div class="rate-box">
+<h3>Basic Construction</h3>
+<p class="rate">Starting ₹1,500</p>
+<p>Per sq. ft.</p>
+</div>
+<div class="rate-box">
+<h3>Standard to Premium</h3>
+<p class="rate">₹2,700 – ₹4,000</p>
+<p>Per sq. ft.</p>
+</div>
+</div>
+<p class="note">Final construction cost depends on design, material quality, specifications and site conditions. Please contact us for a detailed quotation.</p>
+</section>
+
+<section id="plots">
+<h2 class="heading">Plots For Sale in Lucknow</h2>
+<div class="grid">
+
 <div class="card">
-<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=700" alt="Open plot">
-<div><h3>Residential Plot</h3><p>Location: Add plot location</p><p>Size: Add plot size</p><p>Price: Contact for price</p></div>
+<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=700" alt="Residential plot">
+<div>
+<h3>Sultanpur Road</h3>
+<p>Location: Sultanpur Road, Lucknow</p>
+<p>Plot Size: Contact for details</p>
+<p class="price">₹1,500 – ₹3,000 / sq. ft.</p>
+<a class="btn" href="https://wa.me/6393668518?text=I%20am%20interested%20in%20plots%20on%20Sultanpur%20Road">Enquire on WhatsApp</a>
 </div>
+</div>
+
 <div class="card">
-<img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=700" alt="Land">
-<div><h3>Commercial Plot</h3><p>Location: Add plot location</p><p>Size: Add plot size</p><p>Price: Contact for price</p></div>
+<img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=700" alt="Ayodhya Road plot">
+<div>
+<h3>Ayodhya Road</h3>
+<p>Location: Ayodhya Road, Lucknow</p>
+<p>Plot Size: Contact for details</p>
+<p class="price">₹2,000 – ₹3,500 / sq. ft.</p>
+<a class="btn" href="https://wa.me/6393668518?text=I%20am%20interested%20in%20plots%20on%20Ayodhya%20Road">Enquire on WhatsApp</a>
 </div>
+</div>
+
 <div class="card">
-<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=700" alt="Land">
-<div><h3>Available Property</h3><p>Location: Add plot location</p><p>Size: Add plot size</p><p>Price: Contact for price</p></div>
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=700" alt="Sitapur Road plot">
+<div>
+<h3>Sitapur Road</h3>
+<p>Location: Sitapur Road, Lucknow</p>
+<p>Plot Size: Contact for details</p>
+<p class="price">₹800 – ₹2,000 / sq. ft.</p>
+<a class="btn" href="https://wa.me/6393668518?text=I%20am%20interested%20in%20plots%20on%20Sitapur%20Road">Enquire on WhatsApp</a>
 </div>
 </div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=700" alt="Gomti Nagar plot">
+<div>
+<h3>Gomti Nagar</h3>
+<p>Location: Gomti Nagar, Lucknow</p>
+<p>Plot Size: Contact for details</p>
+<p class="price">₹3,500 – ₹4,500 / sq. ft.</p>
+<a class="btn" href="https://wa.me/6393668518?text=I%20am%20interested%20in%20plots%20in%20Gomti%20Nagar">Enquire on WhatsApp</a>
+</div>
+</div>
+
+</div>
+<p class="note">Actual plot rates depend on exact location, size, road access and property details. Please contact us for availability and confirmation.</p>
 </section>
 
 <section>
@@ -109,20 +174,18 @@ footer{background:#091b2c;color:white;text-align:center;padding:20px}
 <h2 class="heading">Contact Us</h2>
 <p>Prince Enterprises Lucknow</p>
 <p>For Construction and Plot Buying & Selling Enquiries</p>
-<p>Phone: 6393668518,
-7905234914</p>
+<p>Phone: 6393668518, 7905234914</p>
 <p><strong>Office Address:</strong> 6V/14, Sector-6, Gomti Nagar Vistar, Lucknow, Uttar Pradesh - 226010</p>
-
 <p><strong>GST Number:</strong> 09DSGPS0645A2ZT</p>
-
 <p><strong>Email:</strong> princeenterprises.lucknow@gmail.com</p>
 
 <form action="mailto:princeenterprises.lucknow@gmail.com" method="post" enctype="text/plain">
-<input name="Name" placeholder="Your Name " required>
+<input name="Name" placeholder="Your Name" required>
 <input name="Phone" placeholder="Your Contact Number" required>
 <textarea name="Message" rows="4" placeholder="Your Enquiry"></textarea>
 <button type="submit">Send Enquiry</button>
 </form>
+
 <a class="btn" href="https://wa.me/6393668518">WhatsApp Us</a>
 </section>
 
@@ -133,3 +196,4 @@ footer{background:#091b2c;color:white;text-align:center;padding:20px}
 
 </body>
 </html>
+
